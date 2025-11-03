@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Santiago",
+    "age": 58,
+    "address": {
+        "street": "Melton Mountains",
+        "city": "Robertfort",
+        "state": "Washington",
+        "zip": "16477"
+    },
+    "contact": {
+        "phone": "730-402-7715x63034",
+        "servicePhone": "800684189"
+    },
+    "birthday": "1967-19-04",
+    "ip": "174.201.48.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Less walk deal walk base history.\nEarly really with detail foreign political. Strategy five leave yeah. Simply later push drug.",
+        "bio": "Close meet performance husband exist beat. Soldier nothing meet. Quality able use what point.\nAudience beyond capital. Require debate find second join nation."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
