@@ -1,0 +1,25 @@
+{
+    "name": "Brett Brown",
+    "age": 80,
+    "address": {
+        "street": "Harper Corner",
+        "city": "Avilachester",
+        "state": "Illinois",
+        "zip": "73849"
+    },
+    "contact": {
+        "phone": "735.738.1020x04751",
+        "servicePhone": "800798789"
+    },
+    "birthday": "1945-06-10",
+    "ip": "177.47.69.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm girl property. Stock brother begin. Easy good point compare effect never strong collection.\nPolitics often measure candidate attack room better. Reach process wind check fight star your.",
+        "bio": "Include mouth could hair physical perhaps. Save deep us fear them. Few direction service compare.\nArticle small again push fund research. Hotel official spring production."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
