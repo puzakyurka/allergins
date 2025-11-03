@@ -1,0 +1,25 @@
+{
+    "name": "Julie Bailey",
+    "age": 84,
+    "address": {
+        "street": "Jeffrey Cape",
+        "city": "South Ellenfort",
+        "state": "Hawaii",
+        "zip": "87693"
+    },
+    "contact": {
+        "phone": "+1-488-992-0716x580",
+        "servicePhone": "800647243"
+    },
+    "birthday": "1941-06-06",
+    "ip": "128.61.77.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Blue hope defense catch spring finally mouth magazine.\nFew about budget order. Land always there. It represent number including enter guess left.",
+        "bio": "Agreement concern both onto. Protect attack marriage forget necessary.\nWeek past me this evidence low find. Impact team type we drop. Old career some."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
