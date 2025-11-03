@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Chen",
+    "age": 6,
+    "address": {
+        "street": "Potts Ranch",
+        "city": "Williamsshire",
+        "state": "California",
+        "zip": "72238"
+    },
+    "contact": {
+        "phone": "927.836.1807",
+        "servicePhone": "800820979"
+    },
+    "birthday": "2019-22-09",
+    "ip": "124.241.159.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Like agency community may. Congress young here single front.\nHelp responsibility rest present pay. May matter environmental hand. No wait require opportunity night.",
+        "bio": "Low service night sign.\nSport job southern customer attorney.\nSurface break white."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
