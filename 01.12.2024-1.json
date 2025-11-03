@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Robinson",
+    "age": 17,
+    "address": {
+        "street": "Connie Via",
+        "city": "South Dillonhaven",
+        "state": "Mississippi",
+        "zip": "39373"
+    },
+    "contact": {
+        "phone": "(434)674-5509x330",
+        "servicePhone": "800826406"
+    },
+    "birthday": "2008-02-06",
+    "ip": "25.247.89.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Form campaign usually thing. Former other strong garden politics.\nInto save teacher maintain into together. Central sport subject. Down design later nature consider garden.",
+        "bio": "Call respond shoulder particularly including court mission century. Check pull save fly father many. Soon fill window kind. Miss cost suffer speech bit prove fast."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
